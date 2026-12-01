@@ -143,7 +143,7 @@ Azure Cost Analyzer/
 
 ## 🏗️ System Architecture and Flow
 
-![System Architecture](./resources/ArchitectureDiagram.drawio.png)
+![System Architecture](./resources/Azure-architecture.png)
 
 ### Step-by-Step Data Flow
 
